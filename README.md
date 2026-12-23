@@ -6,6 +6,13 @@
 
 دليل لخدمات الصرف الصحي ومكافحة الحشرات والآفات في الشارقة. المقالات والتفاصيل على الموقع الرسمي؛ تُؤكد الخدمة والموعد بعد مراجعة المنطقة ونوع العقار والحالة.
 
+## طلب خدمة
+
+- [نموذج طلب الصرف الصحي](https://maribsanitation.wordpress.com/اتصل-بنا/#marib-contact-form) · [نموذج مكافحة الحشرات](https://maribsanitation.wordpress.com/اتصل-بنا/#pest-request)
+- [واتساب مأرب المدينة](https://wa.me/971526480547) · الاتصال: **052 648 0547**
+
+اذكر الإمارة والحي ونوع المشكلة عند الطلب. يُستخدم هذا المستودع للدليل فقط. لا تنشر رقمك أو عنوان العقار أو الصور في قسم Issues العام. أرسل تفاصيل الطلب عبر النموذج أو واتساب، وشارك الصور عبر واتساب فقط.
+
 ## الخدمات الرئيسية
 
 - [خدمات الصرف الصحي](https://maribsanitation.wordpress.com/sharjah-drainage-services/)
@@ -34,6 +41,7 @@
 
 ## مقالات وأدلة الدعم
 
+- [رجوع مياه الغسالة من بالوعة الحمام: كيف تحدد مصدر الماء؟](https://maribsanitation.wordpress.com/2026/10/30/washing-machine-water-backs-up-bathroom-drain/#washer-path)
 - [أسباب انسداد بالوعة المطبخ](https://maribsanitation.wordpress.com/2026/10/30/why-kitchen-drain-clogs/)
 - [لماذا يعود انسداد بالوعة الحمام؟](https://maribsanitation.wordpress.com/2026/10/30/bathroom-drain-clog-returns/)
 - [متى يفيد فحص الصرف بالكاميرا؟](https://maribsanitation.wordpress.com/2026/10/30/when-cctv-drain-inspection-needed/)
@@ -55,10 +63,8 @@
 - [القوارض في النهدة](https://maribsanitation.wordpress.com/rodent-control-al-nahda-sharjah/)
 - [الحمام في التعاون](https://maribsanitation.wordpress.com/pigeon-bird-control-al-taawun-sharjah/)
 
-## تواصل وطلب خدمة
+## روابط رسمية
 
-- [نموذج طلب الصرف الصحي](https://maribsanitation.wordpress.com/اتصل-بنا/#marib-contact-form) · [نموذج مكافحة الحشرات](https://maribsanitation.wordpress.com/اتصل-بنا/#pest-request)
-- [واتساب مأرب المدينة](https://wa.me/971526480547) · الاتصال: **052 648 0547**
 - [موقع مأرب المدينة](https://maribsanitation.wordpress.com/) · [ملف المؤسسة على GitHub](https://github.com/marabelmadennhsanitation/)
 
-اذكر الإمارة والحي ونوع المشكلة عند الطلب. لا تنشر رقمك أو عنوان العقار في قضايا GitHub؛ استخدم نموذج التواصل أو واتساب. تُبلّغ مشكلات الشبكة العامة إلى الجهة المحلية المختصة.
+تُبلّغ مشكلات الشبكة العامة إلى الجهة المحلية المختصة.
