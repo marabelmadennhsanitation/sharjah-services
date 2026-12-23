@@ -68,3 +68,12 @@
 - [موقع مأرب المدينة](https://maribsanitation.wordpress.com/) · [ملف المؤسسة على GitHub](https://github.com/marabelmadennhsanitation/)
 
 تُبلّغ مشكلات الشبكة العامة إلى الجهة المحلية المختصة.
+
+
+## أدلة مصوّرة وتحديثات مأرب المدينة في الشارقة
+
+- [دليل مناطق الصرف الصحي المصوّر](https://www.pinterest.com/pin/1121537113495217617/) · [تجهيز طلب شفط البيارات في الشارقة](https://www.pinterest.com/pin/1121537113495217889/)
+- [دليل مناطق مكافحة الحشرات في الشارقة](https://www.pinterest.com/pin/1121537113495217915/)
+- [Instagram الرسمي – @maraibalmadina](https://www.instagram.com/maraibalmadina/) · [جميع قنوات التواصل الرسمية](https://maribalmadinah.link/)
+
+البطاقات توعوية، والصور التوضيحية ليست توثيقًا لعمل ميداني منفذ. لطلب المعاينة استخدم النموذج المخصص أعلاه.
