@@ -1,3 +1,17 @@
+![مأرب المدينة | MARIB AL MADINA](MARIB-AL-MADINA.webp)
+
+## دليل خدمات ومناطق الشارقة | Service directory
+
+| تصفح حسب المنطقة | تصفح حسب الخدمة |
+|---|---|
+| [الصرف الصحي: كل حي وخدماته](DRAINAGE-AREAS.md) | [أدلة كل خدمة للصرف الصحي](DRAINAGE-GUIDES.md) |
+| [مكافحة الحشرات: كل حي وخدماته](PEST-AREAS.md) | [أدلة كل خدمة لمكافحة الآفات](PEST-GUIDES.md) |
+| [فهرس الأحياء الشامل](AREA-DIRECTORY.md) | [مقالات الدعم](SUPPORT-ARTICLES.md) |
+
+[ابدأ من واجهة الأدلة](SERVICE-GUIDES.md) · [الموقع الرسمي](https://maribsanitation.wordpress.com/) · [واتساب](https://wa.me/971526480547)
+
+---
+
 <img src="https://maribsanitation.wordpress.com/wp-content/uploads/2026/10/marib-kitchen-drain-unblocking.webp" width="440" alt="صورة توضيحية: فني يستخدم أداة لتسليك مصرف حوض المطبخ" />
 
 *صورة توضيحية وليست توثيقًا لزيارة عميل.* [تسليك مصرف المطبخ](https://maribsanitation.wordpress.com/خدمة-تسليك-المجاري-في-الشارقة/)
